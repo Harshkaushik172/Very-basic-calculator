@@ -1,0 +1,74 @@
+/* ===== Global ===== */
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;             
+  color: #f1f5f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* ===== Calculator Box ===== */
+.calculator {
+  background: #1e293b;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.4);
+  text-align: center;
+  width: 320px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* ===== Inputs ===== */
+input {
+  width: 120px;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+  background: #334155;
+  color: #f1f5f9;
+  text-align: center;
+  font-size: 16px;
+}
+
+input:focus {
+  outline: 2px solid #38bdf8;
+}
+
+/* ===== Buttons ===== */
+button {
+  padding: 12px 18px;
+  margin: 6px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+#addbtn { background: #22c55e; }     /* Green */
+#subbtn { background: #f59e0b; }     /* Orange */
+#mulbtn { background: #3b82f6; }     /* Blue */
+#divbtn { background: #ef4444; }     /* Red */
+
+/* ===== Result Box ===== */
+#result {
+  margin-top: 18px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #38bdf8;
+}
